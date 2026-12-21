@@ -1,0 +1,12 @@
+# Local build artifact; the repo tracks sources only (see modules/cine_ei/build.sh).
+# Prebuilt binaries are published as GitHub Releases instead.
+*.so
+*.o
+*.pdb
+*.exe
+
+# Editor / OS noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
